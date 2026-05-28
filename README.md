@@ -24,12 +24,6 @@ Aspiring Full Stack Web Developer focused on building modern and responsive web 
 - 🚧 Currently learning and improving every day
 - 💻 Passionate about Frontend and Full Stack Development
 - 🌱 Exploring modern web technologies and best practices
-- 📂 View my projects on GitHub  
-  → [github.com/mango-gills](https://github.com/mango-gills)
-- 🌐 Visit my portfolio  
-  → [portfolio-v2-zeta-flax.vercel.app](https://portfolio-v2-zeta-flax.vercel.app/)
-- 📮 Reach me at  
-  → **markencinares21@gmail.com**
 
 ---
 
